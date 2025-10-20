@@ -1,0 +1,374 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\controllers\\likescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:controllers\\likescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\repositories\\actions\\likerepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:repositories\\actions\\likerepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\repositories\\users\\authrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:repositories\\users\\authrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\data\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:data\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\interfaces\\actions\\ilikerepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:interfaces\\actions\\ilikerepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\interfaces\\books\\ibookrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:interfaces\\books\\ibookrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\models\\actions\\like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:models\\actions\\like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\dtos\\books\\bookresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:dtos\\books\\bookresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\interfaces\\users\\iauthrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:interfaces\\users\\iauthrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\models\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:models\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\dtos\\users\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:dtos\\users\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\dtos\\users\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:dtos\\users\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\repositories\\books\\bookrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:repositories\\books\\bookrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\dtos\\books\\likerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:dtos\\books\\likerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\bookapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:bookapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|c:\\users\\natch\\desktop\\homeprotest\\bookapi\\bookapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{1B0159C3-6115-4CC9-91FA-342553609282}|BookAPI.csproj|solutionrelative:bookapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwC8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-20T15:14:07.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\DTOs\\Users\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\Users\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\DTOs\\Users\\LoginRequest.cs",
+              "RelativeToolTip": "DTOs\\Users\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:33:18.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Repositories\\Users\\AuthRepositories.cs",
+              "RelativeDocumentMoniker": "Repositories\\Users\\AuthRepositories.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Repositories\\Users\\AuthRepositories.cs",
+              "RelativeToolTip": "Repositories\\Users\\AuthRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:31:16.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookResponse.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\DTOs\\Books\\BookResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\Books\\BookResponse.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\DTOs\\Books\\BookResponse.cs",
+              "RelativeToolTip": "DTOs\\Books\\BookResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:34:18.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:18:36.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Like.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Models\\Actions\\Like.cs",
+              "RelativeDocumentMoniker": "Models\\Actions\\Like.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Models\\Actions\\Like.cs",
+              "RelativeToolTip": "Models\\Actions\\Like.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:03:41.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBookRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Interfaces\\Books\\IBookRepositories.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Books\\IBookRepositories.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Interfaces\\Books\\IBookRepositories.cs",
+              "RelativeToolTip": "Interfaces\\Books\\IBookRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:08:37.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MongoDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Data\\MongoDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\MongoDbContext.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Data\\MongoDbContext.cs",
+              "RelativeToolTip": "Data\\MongoDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:24:37.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LikeRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Repositories\\Actions\\LikeRepositories.cs",
+              "RelativeDocumentMoniker": "Repositories\\Actions\\LikeRepositories.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Repositories\\Actions\\LikeRepositories.cs",
+              "RelativeToolTip": "Repositories\\Actions\\LikeRepositories.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwB0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:41:11.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowEMAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:41:00.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LikesController.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Controllers\\LikesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LikesController.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Controllers\\LikesController.cs",
+              "RelativeToolTip": "Controllers\\LikesController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswDsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:42:36.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:18:36.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T12:11:29.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ILikeRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Interfaces\\Actions\\ILikeRepositories.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Actions\\ILikeRepositories.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Interfaces\\Actions\\ILikeRepositories.cs",
+              "RelativeToolTip": "Interfaces\\Actions\\ILikeRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:36:37.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\DTOs\\Users\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\Users\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\DTOs\\Users\\RegisterRequest.cs",
+              "RelativeToolTip": "DTOs\\Users\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:32:50.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IAuthRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Interfaces\\Users\\IAuthRepositories.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Users\\IAuthRepositories.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Interfaces\\Users\\IAuthRepositories.cs",
+              "RelativeToolTip": "Interfaces\\Users\\IAuthRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:29:21.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Models\\Users\\User.cs",
+              "RelativeDocumentMoniker": "Models\\Users\\User.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Models\\Users\\User.cs",
+              "RelativeToolTip": "Models\\Users\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:01:18.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Repositories\\Books\\BookRepositories.cs",
+              "RelativeDocumentMoniker": "Repositories\\Books\\BookRepositories.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\Repositories\\Books\\BookRepositories.cs",
+              "RelativeToolTip": "Repositories\\Books\\BookRepositories.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwB0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:49:00.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LikeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\DTOs\\Books\\LikeRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\Books\\LikeRequest.cs",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\DTOs\\Books\\LikeRequest.cs",
+              "RelativeToolTip": "DTOs\\Books\\LikeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:33:46.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BookAPI",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\BookAPI.csproj",
+              "RelativeDocumentMoniker": "BookAPI.csproj",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\BookAPI.csproj",
+              "RelativeToolTip": "BookAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T12:10:39.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BookAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\BookAPI.csproj",
+              "RelativeDocumentMoniker": "BookAPI.csproj",
+              "ToolTip": "C:\\Users\\natch\\Desktop\\HomeProTest\\BookAPI\\BookAPI.csproj",
+              "RelativeToolTip": "BookAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T11:58:58.004Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
